@@ -942,11 +942,11 @@ export const CreativeFontCard: React.FC = () => {
       bgPreview: '🏖',
     },
     {
-      title: 'Json',
-      desc: 'Widget',
-      tag: 'file',
-      url: 'https://lettore-json-universale.vercel.app/',
-      bgPreview: '🖥️',
+      title: 'Stickera',
+      desc: 'Stckers4',
+      tag: 'immagini',
+      url: 'https://stickera.netlify.app/',
+      bgPreview: '😺',
     },
     {
       title: 'Emoji',
