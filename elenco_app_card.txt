@@ -261,3 +261,7 @@ CARD DELLA SCRIVANIA (28 card)
 - Mini Ide                    -> https://mini-ide.vercel.app/
 - Sito Console Frame          -> https://sito-console-frame.netlify.app/
 - Editor con template         -> https://editor-di-codice.vercel.app/
+- Bento Studio                -> https://bento-studio-ten.vercel.app
+- Editor Bento                -> https://editor-bento-black.vercel.app
+- DevStudy                    -> https://dev-study-sable.vercel.app
+- Menu Studio                 -> https://menu-studio.netlify.app

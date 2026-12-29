@@ -438,6 +438,30 @@ export const VsCodeCard: React.FC = () => {
               "Editor con template"
             </a>
           </li>
+          <li className="flex items-center gap-1.5 text-stone-300">
+            <span className="text-purple-400">import</span>
+            <a href="https://bento-studio-ten.vercel.app" target="_blank" rel="noopener noreferrer" className="text-amber-200 hover:underline">
+              "Bento Studio"
+            </a>
+          </li>
+          <li className="flex items-center gap-1.5 text-stone-300">
+            <span className="text-purple-400">import</span>
+            <a href="https://editor-bento-black.vercel.app" target="_blank" rel="noopener noreferrer" className="text-amber-200 hover:underline">
+              "Editor Bento"
+            </a>
+          </li>
+          <li className="flex items-center gap-1.5 text-stone-300">
+            <span className="text-purple-400">import</span>
+            <a href="https://dev-study-sable.vercel.app" target="_blank" rel="noopener noreferrer" className="text-amber-200 hover:underline">
+              "DevStudy"
+            </a>
+          </li>
+          <li className="flex items-center gap-1.5 text-stone-300">
+            <span className="text-purple-400">import</span>
+            <a href="https://menu-studio.netlify.app" target="_blank" rel="noopener noreferrer" className="text-amber-200 hover:underline">
+              "Menu Studio"
+            </a>
+          </li>
         </ul>
       </div>
     </div>
