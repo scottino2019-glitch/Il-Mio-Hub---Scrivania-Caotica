@@ -682,6 +682,9 @@ export default function App() {
             <CuckooClockCard playSoundBlip={playSoundBlip} />
             <ArtistPaletteCard playSoundBlip={playSoundBlip} />
             <CreativeFontCard />
+            <div className="desk-card flex justify-center">
+              <PromoCardModal />
+            </div>
           </div>
 
           {/* COLONNA 2: Editor di testo piccolo in primo piano + Note Volanti */}
@@ -709,9 +712,6 @@ export default function App() {
             <StickyNoteCard playSoundBlip={playSoundBlip} />
             <div className="desk-card flex justify-center">
               <RetroCrtCard />
-            </div>
-            <div className="desk-card flex justify-center">
-              <PromoCardModal />
             </div>
           </div>
 
