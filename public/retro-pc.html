@@ -148,7 +148,7 @@
               </div>
 
               <!-- Blue Text Editor View EDIT.EXE overlay (Hidden by default) -->
-              <div id="pc-editor-view" class="absolute inset-1.5 bg-stone-200 border-2 border-stone-600 rounded p-1.5 font-mono text-xs hidden flex-col justify-between text-neutral-900 shadow-2xl z-40 select-text">
+              <div id="pc-editor-view" class="absolute inset-1.5 bg-stone-200 border-2 border-stone-600 rounded p-1.5 font-mono text-xs hidden flex flex-col justify-between text-neutral-900 shadow-2xl z-40 select-text">
                 <div class="flex justify-between items-center bg-blue-900 text-stone-100 p-1.5 rounded-t text-[8px] font-black uppercase">
                   <span>📝 DOS EDIT v1.2 (EDITOR ATTIVO)</span>
                   <div class="flex items-center gap-1.5">
@@ -156,7 +156,7 @@
                     <button onclick="closePcEditor()" class="px-1 text-white bg-red-600 hover:bg-red-500 rounded font-bold font-mono cursor-pointer leading-none h-4">X</button>
                   </div>
                 </div>
-                <textarea id="pc-editor-textarea" class="grow bg-blue-950 text-yellow-300 font-mono text-[9.5px] p-2 mt-1 rounded resize-none border border-blue-900 outline-none focus:ring-1 focus:ring-yellow-400 leading-normal" placeholder="Scrivi qui il tuo codice o note..."></textarea>
+                <textarea id="pc-editor-textarea" class="grow w-full min-h-0 bg-blue-950 text-yellow-300 font-mono text-[9.5px] p-2 mt-1 rounded resize-none border border-blue-900 outline-none focus:ring-1 focus:ring-yellow-400 leading-normal" placeholder="Scrivi qui il tuo codice o note..."></textarea>
                 <div class="flex gap-2 justify-end mt-1.5 shrink-0 items-center">
                   <span class="text-[7.5px] text-stone-600 font-bold uppercase">FILE:</span>
                   <input id="pc-editor-filename" type="text" value="UTENTE.TXT" class="bg-white text-stone-900 font-mono text-[8px] px-1.5 py-0.5 border border-stone-405 rounded w-20 outline-none uppercase font-black" />
