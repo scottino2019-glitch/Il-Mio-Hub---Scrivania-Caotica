@@ -316,18 +316,6 @@ export const SmartphoneCard: React.FC<StaticCardsProps> = ({ playSoundBlip }) =>
               </a>
 
               <a 
-                href="https://vox-libro.vercel.app/" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                onClick={() => playSoundBlip(880, 'sine', 0.05)}
-                className="app-tile flex flex-col items-center justify-center p-3.5 bg-indigo-950/40 hover:bg-indigo-950/60 border border-indigo-500/15 hover:border-indigo-500/40 rounded-2xl transition-all hover:-translate-y-1"
-              >
-                <span className="text-3xl mb-1.5">🎧</span>
-                <span className="text-[11px] text-white font-bold tracking-tight">VoxLibro</span>
-                <span className="text-[7.5px] text-indigo-400 font-mono mt-1 opacity-85">LINK DIRETTO ↗</span>
-              </a>
-
-              <a 
                 href="https://biblioteca-six-plum.vercel.app/" 
                 target="_blank" 
                 rel="noopener noreferrer" 

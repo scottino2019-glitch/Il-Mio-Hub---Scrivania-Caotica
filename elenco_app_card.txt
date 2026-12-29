@@ -92,7 +92,6 @@ CARD DELLA SCRIVANIA (28 card)
 10. SmartphoneCard (Libri & Codex)
 --------------------------------------------------------------------
 - Libreria                    -> https://libreria-pdf.vercel.app/
-- VoxLibro                    -> https://vox-libro.vercel.app/
 - Biblioteca                  -> https://biblioteca-six-plum.vercel.app/
 - Z-Library                   -> https://1lib.sk/
 - ReactLab                    -> Laboratorio-programmazione.html

@@ -17,6 +17,7 @@ import {
   AppuntiVolantiCard,
 } from './components/StaticCards';
 import ComicLinksCard from './components/ComicLinksCard';
+import VintagePhoneCard from './components/VintagePhoneCard';
 import PromoCardModal from './components/PromoCardModal';
 import RetroCrtCard from './components/RetroCrtCard';
 import RotoScopioAppsCard from './components/RotoScopioAppsCard';
@@ -703,6 +704,7 @@ export default function App() {
             <PreferitiCard playSoundBlip={playSoundBlip} />
             <QuadernoEditorCard />
             <SmartphoneCard playSoundBlip={playSoundBlip} />
+            <VintagePhoneCard />
             <AlbumCssCard playSoundBlip={playSoundBlip} />
             <StickyNoteCard playSoundBlip={playSoundBlip} />
             <div className="desk-card flex justify-center">
