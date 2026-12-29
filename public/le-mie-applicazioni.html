@@ -304,6 +304,19 @@
       font-variant-numeric: tabular-nums;
       white-space: nowrap;
     }
+  
+    /* Navigabile anche dentro il telefonino vintage (schermo stretto) */
+    html, body, .book-shell { height: 100%; }
+    .book-frame-container { min-height: 0; }
+    #book-frame { min-height: 0; }
+    .toc-drawer { width: min(320px, 92vw); }
+    @media (max-width: 560px) {
+      .book-navbar { height: 46px; padding: 0 0.35rem; }
+      .nav-title, .font-controls { display: none; }
+      .nav-btn { padding: 0.3rem 0.5rem; font-size: 0.78rem; min-height: 34px; }
+      .book-footer { height: 46px; padding: 0 0.35rem; gap: 0.3rem; }
+      .page-indicator { font-size: 0.75rem; }
+    }
   </style>
 </head>
 <body data-theme="paper">
@@ -525,6 +538,14 @@
       frame.onload = function() {
         applyFontSizeToIframe();
         applyTheme();
+        try {
+          const doc = frame.contentDocument;
+          if (doc && doc.head) {
+            const st = doc.createElement('style');
+            st.textContent = 'body{padding:16px 12px 4rem !important;max-width:100% !important;overflow-x:hidden}table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}td,th{word-break:break-word}a{word-break:break-word}';
+            doc.head.appendChild(st);
+          }
+        } catch(e) {}
       };
 
       frame.srcdoc = htmlContent;
