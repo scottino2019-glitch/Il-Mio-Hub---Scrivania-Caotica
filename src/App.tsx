@@ -680,11 +680,11 @@ export default function App() {
             <AgendaCard playSoundBlip={playSoundBlip} />
             <LavagnaCard />
             <CuckooClockCard playSoundBlip={playSoundBlip} />
-            <ArtistPaletteCard playSoundBlip={playSoundBlip} />
-            <CreativeFontCard />
             <div className="desk-card flex justify-center">
               <PromoCardModal />
             </div>
+            <ArtistPaletteCard playSoundBlip={playSoundBlip} />
+            <CreativeFontCard />
           </div>
 
           {/* COLONNA 2: Editor di testo piccolo in primo piano + Note Volanti */}
