@@ -683,8 +683,8 @@ export default function App() {
             <div className="desk-card flex justify-center">
               <PromoCardModal />
             </div>
-            <ArtistPaletteCard playSoundBlip={playSoundBlip} />
             <CreativeFontCard />
+            <ArtistPaletteCard playSoundBlip={playSoundBlip} />
           </div>
 
           {/* COLONNA 2: Editor di testo piccolo in primo piano + Note Volanti */}
@@ -722,8 +722,8 @@ export default function App() {
             <SnippetCreatorCard />
             <FatCatCard playSoundBlip={playSoundBlip} />
             <ColorMarkersCard playSoundBlip={playSoundBlip} />
-            <CrtMonitorCard playSoundBlip={playSoundBlip} />
             <VsCodeCard />
+            <CrtMonitorCard playSoundBlip={playSoundBlip} />
           </div>
         </div>
       </main>
